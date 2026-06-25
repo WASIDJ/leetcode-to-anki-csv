@@ -1,0 +1,14 @@
+[project]
+name = "leetcode-to-anki-csv"
+version = "0.1.0"
+description = "Fetch LeetCode CN problems and export Anki-compatible CSV rows."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "drissionpage>=4.1.1.4",
+    "markdown>=3.10.2",
+    "python-markdown-math>=0.9",
+]
+
+[dependency-groups]
+dev = []

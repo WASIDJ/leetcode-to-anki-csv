@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Local LeetCode credentials and browser/curl exports.
+scripts/leetcode.local.json
+scripts/.leetcode_cookie
+scripts/leetcode.curl.local
+*.curl.local
+
+# Generated exports.
+tmp.csv
+*.csv
